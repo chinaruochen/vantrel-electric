@@ -5,6 +5,7 @@ window.VANTREL = {
   company: ['Vantrel Electric', 'Vantrel 电气'],
   email: '', // Add the verified sales mailbox to enable mailto. No data is submitted to a server.
   preview: true,
+  publicBase: 'https://webgl-demo.click/vantrel/', // Used when sharing from a local file.
   catalog: 'downloads/vantrel-catalog.pdf',
   workshop: 'assets/plant.webp',
   series: [
