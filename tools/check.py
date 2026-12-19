@@ -14,6 +14,7 @@ from playwright.sync_api import sync_playwright
 
 BASE = sys.argv[1].rstrip("/") + "/" if len(sys.argv) > 1 else "http://127.0.0.1:18352/"
 HOST = urlsplit(BASE)
+REPOSITORY = "https://github.com/chinaruochen/vantrel-electric"
 CATALOG = (Path(__file__).resolve().parents[1] / "site/downloads/vantrel-catalog.pdf").read_bytes()
 SECTIONS = ("products", "applications", "customization", "about", "resources")
 SERIES = ("ve", "vx", "vd")
@@ -95,11 +96,16 @@ def inspect_pages(p):
             unknown = p.locator("button:not([data-menu],[data-lang],[data-dir],[data-share],"
                                 "[data-privacy],#rfq button)")
             assert unknown.count() == 0, (p.url, unknown.all_inner_texts())
+            repo = p.locator(f'footer a[href="{REPOSITORY}"]')
+            assert repo.count() == 1 and repo.is_visible(), p.url
+            assert repo.inner_text() == ("GitHub 源码" if zh else "Source on GitHub"), p.url
+            assert repo.get_attribute("target") == "_blank", p.url
+            assert {"noopener", "noreferrer"}.issubset((repo.get_attribute("rel") or "").split()), p.url
             links = p.locator("a").evaluate_all("nodes => nodes.map(a => [a.getAttribute('href'),a.href])")
             destinations = set()
             for raw, url in links:
                 assert raw and raw != "#", (p.url, raw)
-                if url == BASE + "downloads/vantrel-catalog.pdf":
+                if url in (BASE + "downloads/vantrel-catalog.pdf", REPOSITORY):
                     continue
                 target = page_id(url)
                 destinations.add(target)

@@ -1,8 +1,15 @@
-# Vantrel Electric 官网交接
+# Vantrel Electric 中英文外贸网站模板
 
 [英文站](https://webgl-demo.click/vantrel/)　[中文站](https://webgl-demo.click/vantrel/?lang=zh)　[产品中心](https://webgl-demo.click/vantrel/products.html?lang=zh)　[型号链接示例](https://webgl-demo.click/vantrel/ve-64.html?lang=zh)
 
 这是中英文静态预览站，Vantrel Electric 是暂拟品牌，未经商标检索。可直接分享链接，页面公开可访问，已加 noindex。不要上传保密图纸、客户名单或内部报价。网站、示例图片和英文目录都保存在 `site/`。只有这个文件夹中的内容需要部署。
+
+## 开源许可与演示素材
+
+- [GitHub 源码](https://github.com/chinaruochen/vantrel-electric) 中的原创 HTML、CSS、JavaScript、Python 工具和配套开发说明采用 [MIT 许可证](LICENSE)。复制或分发代码时请保留版权声明和许可文本。
+- Manrope 字体单独适用 [SIL Open Font License 1.1](site/assets/Manrope-LICENSE.txt)。随站点分发字体时请一并保留该许可文件。
+- 七张 WebP 图片由 AI 生成，详见[图片与提示词](docs/images.md)。这些图片、示例标志、英文 PDF 目录和产品示例内容供演示模板时使用，未纳入代码的 MIT 许可。改作企业官网时，请换成自有或获授权的品牌和实拍素材。
+- 规格、型号、选型图和业务文案均为示例。正式发布前请按实际供货能力核实参数、图纸和认证资料。示例工厂图不代表特定企业的真实生产现场。
 
 ## 页面与跳转
 

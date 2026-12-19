@@ -152,6 +152,8 @@ footer{background:#10171c;color:white}
 .footer-main{padding:56px 0}
 .footlinks{gap:clamp(18px,2.55vw,50px);font-size:14px;color:#e4e7eb}
 .footbase{border-top:1px solid #ffffff32;color:#afbbc4;gap:24px;font-size:12px;padding:25px 0}
+.footbase a,.footbase span:first-child{white-space:nowrap}
+.footbase a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .to-top:hover svg{transform:translateY(-2px)}
 html.locked{overflow:hidden}
 dialog{border:0;background:white;color:var(--ink);padding:clamp(25px,3.6vw,55px);margin:auto;width:min(780px,94vw);max-width:94vw;max-height:92dvh;overflow:auto;border-radius:10px;overscroll-behavior:contain}
@@ -272,6 +274,7 @@ textarea{resize:vertical}
   .detail-text .dlg-actions{flex-direction:column;align-items:stretch}
 }
 @media(max-width:409px){
+  .footbase{column-gap:12px}
   .logo{font-size:17px}.logo img{width:29px}.logo small{font-size:6px}.utilities{gap:11px}.hero-cta{gap:14px}.hero-cta .btn{gap:8px;padding:0 12px}.hero-cta .link{font-size:11px}
   .hero-cta .link svg{display:none}.hero{--height:612px}.hero-inner{padding-bottom:99px}
   .utilities .btn{white-space:nowrap;padding-inline:8px}.track{width:38px}.count{gap:6px;margin-left:3px}.lang svg{display:none}.model-code:before{display:none}.hero-model{gap:3px}

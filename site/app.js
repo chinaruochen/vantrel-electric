@@ -164,6 +164,7 @@ function render(){
         </div>
         <div class="footbase"><span>© ${new Date().getFullYear()} ${loc(C.company)}</span>
           ${C.preview?`<span>${t('Concept preview. Product imagery and specifications are illustrative.','网站预览版，产品图片及规格均为示例。')}</span>`:''}
+          <a href="https://github.com/chinaruochen/vantrel-electric" target="_blank" rel="noopener noreferrer">${t('Source on GitHub','GitHub 源码')}</a>
           <button data-privacy>${t('Privacy','隐私说明')}</button>
         </div>
       </div>
